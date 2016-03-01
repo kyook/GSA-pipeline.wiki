@@ -2,6 +2,10 @@ Welcome to the GSA-pipeline wiki!
 
 Original documentation is here:  http://wiki.wormbase.org/index.php/Caltech_documentation
 
+
+***
+
+
 James leaving documentation:
 > The following cron jobs on textpresso-dev.caltech.edu automate the GSA pipeline, show location of scripts and demonstrate the order in which they are run.
 >
